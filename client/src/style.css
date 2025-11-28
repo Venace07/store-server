@@ -1,0 +1,78 @@
+.app{
+    height: 100vh;
+    padding: 0px 100px;
+    display: flex;
+    justify-content: center;
+}
+.heading{
+    text-align: center;
+}
+.items{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+}
+.item{
+    margin: 1px;
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    gap:10;
+    align-items: center;
+}
+img{
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    background-color: rgb(115, 199, 199);
+}
+.delete{
+    margin: 6px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 6px;
+    cursor: pointer;
+    background-color: rgb(217, 113, 132);
+}
+.update{
+    margin: 6px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 6px;
+    cursor: pointer;
+    background-color: rgb(113, 223, 150);
+}
+.form{
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+input{
+    width: 250px;
+    padding: 10px;
+    border: 1px solid gray;
+}
+.formbtn{
+    border: none;
+    padding: 10px;
+    background-color: lightcoral;
+    color: white;
+}
+.pic-file {
+    border: 2px dashed #ccc;
+    min-height: 150px;
+    background: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 20px 0;
+    transition: 0.3s;
+  }
+  
+  .pic-file.dragging {
+    background-color: #e0f7fa;
+    border-color: #00bcd4;
+  }
